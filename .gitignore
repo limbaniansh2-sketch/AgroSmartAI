@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+# local database and backups (created automatically on first run)
+agrosmart.db
+*.db-journal
+*.bak
+.DS_Store
